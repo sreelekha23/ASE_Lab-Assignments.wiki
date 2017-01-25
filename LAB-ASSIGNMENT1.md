@@ -7,3 +7,6 @@ UML DIAGRAM
 
 BOARD 
 ![BOARD](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/BOARD.PNG)
+
+3 MILESTONES
+![3MILESTONES](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/3MILESTONES.PNG)
