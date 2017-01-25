@@ -16,3 +16,4 @@ OPEN ISSUES
 
 CLOSED ISSUES
 
+![CLOSED ISSUES](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/CLOSEDISSUES.PNG)
