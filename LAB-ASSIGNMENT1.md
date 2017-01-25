@@ -10,3 +10,9 @@ BOARD
 
 3 MILESTONES
 ![3MILESTONES](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/3MILESTONES.PNG)
+
+OPEN ISSUES
+![OPENISSUES](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/OPENISSUES.PNG)
+
+CLOSED ISSUES
+
