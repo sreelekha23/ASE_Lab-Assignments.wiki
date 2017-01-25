@@ -3,3 +3,6 @@ Welcome to the ASE_Lab-Assignments wiki!
 This wiki page consists of ASE LAB ASSIGNMENT1.
 
 UML DIAGRAM
+![UML diagram](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT1/DOCUMENTATION/uml%20diagrams.PNG)
+
+BOARD 
