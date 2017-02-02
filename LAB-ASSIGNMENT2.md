@@ -18,7 +18,7 @@ Home page auto fill
 
 Home page with weather and route
 
-
+![weather and route](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT2/DOCUMENTATION/weather%20and%20map.PNG)
 
 
 
