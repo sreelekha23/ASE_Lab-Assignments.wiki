@@ -14,6 +14,10 @@ Registration page after filling
 
 Home page auto fill
 
+![autofill](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT2/DOCUMENTATION/autofill.PNG)
+
+Home page with weather and route
+
 
 
 
