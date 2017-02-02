@@ -10,6 +10,10 @@ This is my registration page
 
 Registration page after filling
 
+![after registration](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT2/DOCUMENTATION/registerafter.PNG)
+
+Home page auto fill
+
 
 
 
