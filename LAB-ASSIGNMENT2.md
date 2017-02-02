@@ -6,4 +6,10 @@ This is my login page
 
 This is my registration page
 
+![registration page](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT2/DOCUMENTATION/register.PNG)
+
+Registration page after filling
+
+
+
 
