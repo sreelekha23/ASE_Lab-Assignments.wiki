@@ -11,6 +11,12 @@ On launching the application, user can see a login page where they can use their
 
 ![loginpage](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/loginpage.PNG)
 
+After signing into the facebook page we get an image as
+
+![facebooklogin](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/facebooklogin.PNG)
+
+After signing in we get a home page which contains both the Apis
+
 
 
 
