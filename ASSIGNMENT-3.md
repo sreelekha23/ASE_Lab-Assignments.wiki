@@ -33,4 +33,6 @@ The second API is a text to speech, when given an address location it gives the 
 
 This is the output of the following zipcode API
 
+![textoutput](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/zipcodetext.PNG)
 
+This is the speech output
