@@ -17,6 +17,10 @@ After signing into the facebook page we get an image as
 
 After signing in we get a home page which contains both the Apis
 
+![homepage](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/home.PNG)
+
+I have created two APIS one is a barcode scanner. It scans the given barcode and gives the description  of the product
+
 
 
 
