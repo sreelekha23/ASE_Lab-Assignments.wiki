@@ -21,6 +21,10 @@ After signing in we get a home page which contains both the Apis
 
 I have created two APIS one is a barcode scanner. It scans the given barcode and gives the description  of the product
 
+![barcode](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/BARCODE.PNG)
+
+If given a bar code url the following will the the output
+
 
 
 
