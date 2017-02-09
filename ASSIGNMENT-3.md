@@ -29,5 +29,8 @@ If given a bar code url the following will the the output
 
 The second API is a text to speech, when given an address location it gives the zipcode as the output and the speech of the zipcode
 
+![ZIPCODE](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT3/DOCUMENTATION/ZIPCODE.PNG)
+
+This is the output of the following zipcode API
 
 
