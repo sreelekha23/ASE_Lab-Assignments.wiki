@@ -6,3 +6,7 @@ login page wireframe
 
 registration page wireframe
 
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/registerwf.PNG)
+
+Location wireframe
+
