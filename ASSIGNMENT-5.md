@@ -10,3 +10,7 @@ registration page wireframe
 
 Location wireframe
 
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/loactionwf.PNG)
+
+Login page
+
