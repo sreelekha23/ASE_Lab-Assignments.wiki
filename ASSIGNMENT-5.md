@@ -18,7 +18,7 @@ Login page
 
 login page after entering the details
 
-https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/login2.png
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/login2.png)
 
 login page inserting image
 
