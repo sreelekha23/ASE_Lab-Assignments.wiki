@@ -2,6 +2,7 @@ SREELEKHA KOMMAREDDY CLASS ID: 45 EMAIL SKWYB.MAIL.UMKC.EDU
 
 
 login page wireframe
+
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/loginwf.PNG)
 
 registration page wireframe
@@ -23,7 +24,6 @@ login page inserting image
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT5/DOCUMENTATION/login3.png)
 
 login page after inserting image
-
 
 
 after signup
