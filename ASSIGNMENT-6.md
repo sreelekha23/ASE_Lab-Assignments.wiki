@@ -4,3 +4,7 @@ SMART WATCH EMULATOR
 To access phone to your emulator
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch1.PNG)
 
+My application on emulator
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch2.PNG)
+
+
