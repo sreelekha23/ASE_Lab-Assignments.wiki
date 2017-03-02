@@ -10,5 +10,11 @@ My application on emulator
 Enabling your location
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch4.PNG)
 
+Giving permissions
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch5.PNG)
+
+Location
+
+
 
 
