@@ -18,6 +18,8 @@ Location
 
 cardboard application
 
+360 video viewer with an additional spatial audio feature
+
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/video1.jpeg)
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/video2.jpeg)
