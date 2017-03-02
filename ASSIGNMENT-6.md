@@ -14,6 +14,9 @@ Giving permissions
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch5.PNG)
 
 Location
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch6.PNG)
+
+cardboard application
 
 
 
