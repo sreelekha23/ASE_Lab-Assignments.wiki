@@ -7,4 +7,8 @@ To access phone to your emulator
 My application on emulator
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch2.PNG)
 
+Enabling your location
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT6/DOCUMENTATION/smartwatch4.PNG)
+
+
 
