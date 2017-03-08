@@ -19,3 +19,5 @@ Registration page
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/REGISTER%20SNIP.PNG)
 
 Android login and registration page
+
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/login%20wireframe.PNG)
