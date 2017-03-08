@@ -21,3 +21,4 @@ Registration page
 Android login and registration page
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/login%20wireframe.PNG)
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/register%20wire%20frame.PNG)
