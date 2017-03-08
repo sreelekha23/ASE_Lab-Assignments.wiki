@@ -7,3 +7,11 @@ Lab Assignment 7:
 2)Creating Mashup for Home Page which will display after Login.
 
 3)Run it with Ionic Framework to get Output.
+
+WIREFRAMES
+
+Login page
+
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/LOGIN%20SNIPP.PNG)
+
+Registration page
