@@ -49,9 +49,9 @@ login page
 Login page after entering details
 
 Registration page
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android%20register.JPG)
 Registration page after entering details
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android%20register1.JPG)
 Android home page
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android1.JPG)
