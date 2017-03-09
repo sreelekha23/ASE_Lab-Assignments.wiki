@@ -26,9 +26,9 @@ Android login and registration page
 Ionic Framework outputs
 
 login page
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/login1.JPG)
 Login page after entering details
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/login2.JPG)
 Registration page
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/register1.JPG)
 Registration page after entering details
