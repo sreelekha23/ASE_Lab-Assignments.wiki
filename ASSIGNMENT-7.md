@@ -36,8 +36,10 @@ Registration page after entering details
 Home page which consists of sentiment analysis and custom search
 
 Home page 
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home2.JPG)
 
 Home page search
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home3.JPG)
 
 Custom search
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home4.JPG)
