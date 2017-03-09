@@ -43,3 +43,11 @@ Home page search
 
 Custom search
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home4.JPG)
+
+Android home page
+Sentiment analysis
+
+Home page2
+
+Home page3
+
