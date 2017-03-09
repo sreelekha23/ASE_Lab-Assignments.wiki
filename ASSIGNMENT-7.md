@@ -30,8 +30,9 @@ login page
 Login page after entering details
 
 Registration page
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/register1.JPG)
 Registration page after entering details
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/register2.JPG)
 
 Home page which consists of sentiment analysis and custom search
 Home page 
