@@ -45,13 +45,12 @@ Custom search
 
 Android home page
 
-Sentiment analysis
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android1.JPG)
 
-Home page2
+Home page
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android2.JPG)
 
-Home page3
+Home page
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android3.JPG)
