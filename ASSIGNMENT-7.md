@@ -43,6 +43,14 @@ Home page search
 Custom search
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home4.JPG)
 
+login page
+
+Login page after entering details
+
+Registration page
+
+Registration page after entering details
+
 Android home page
 
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android1.JPG)
