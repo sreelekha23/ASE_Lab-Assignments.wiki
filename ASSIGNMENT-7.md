@@ -45,8 +45,7 @@ Custom search
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/home4.JPG)
 
 login page
-
-Login page after entering details
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT7/DOCUMENTATION/android%20register.JPG)
 
 Registration page
 
