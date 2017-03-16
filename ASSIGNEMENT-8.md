@@ -18,6 +18,9 @@ WEB REGISTER AFTER GIVING DETAILS
 BAR CODE SCANNER PAGE AFTER LOGIN
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/afterlogin.PNG)
 
+ANDROID PAGE
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/first.jpeg)
+
 ANDROID LOGIN
 
 ANDROID LOGIN AFTER GIVING DETAILS
