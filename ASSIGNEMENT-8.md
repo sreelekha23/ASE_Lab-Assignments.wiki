@@ -1,5 +1,8 @@
 SREELEKHA KOMMAREDDY CLASS ID: 45 EMAIL SKWYB.MAIL.UMKC.EDU
 
 WEB IONIC MAIN PAGE
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/first.PNG)
+
+
  
 
