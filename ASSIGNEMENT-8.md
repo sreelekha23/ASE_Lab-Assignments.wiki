@@ -46,7 +46,9 @@ LOGIN PAGE YSLOW TESTING
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/loginyslow.PNG)
 
 REGISTER PAGE YSLOW TESTING
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/registeryslow.PNG)
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/signupcomponents.PNG)
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/registerstats.PNG)
 HOME PAGE YSLOW TESTING
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/homeyslow.PNG)
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/homeyslow2.PNG)
