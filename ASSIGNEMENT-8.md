@@ -16,6 +16,7 @@ WEB REGISTER AFTER GIVING DETAILS
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/webregister2.PNG)
 
 BAR CODE SCANNER PAGE AFTER LOGIN
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/afterlogin.PNG)
 
 ANDROID LOGIN
 
