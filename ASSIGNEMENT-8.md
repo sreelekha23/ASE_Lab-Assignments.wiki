@@ -43,6 +43,7 @@ YSLOW TESTING
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/yslow3.PNG)
 
 LOGIN PAGE YSLOW TESTING
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/loginyslow.PNG)
 
 REGISTER PAGE YSLOW TESTING
 
