@@ -45,6 +45,9 @@ LOGIN PAGE YSLOW TESTING
 REGISTER PAGE YSLOW TESTING
 
 HOME PAGE YSLOW TESTING
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/homeyslow.PNG)
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/homeyslow2.PNG)
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/homeyslow3.PNG)
 
 
 
