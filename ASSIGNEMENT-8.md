@@ -22,11 +22,13 @@ ANDROID PAGE
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/first.jpeg)
 
 ANDROID LOGIN
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/login.jpeg)
 
 ANDROID LOGIN AFTER GIVING DETAILS
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/login2.jpeg)
 
 ANDROID REGISTER AFTER GIVING DETAILS
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/register.jpeg)
 
 ANDROID CODE SCANNER PAGE AFTER LOGIN
 
