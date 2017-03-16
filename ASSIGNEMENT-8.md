@@ -30,15 +30,17 @@ ANDROID LOGIN AFTER GIVING DETAILS
 ANDROID REGISTER AFTER GIVING DETAILS
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/register.jpeg)
 
-ANDROID CODE SCANNER PAGE AFTER LOGIN
-
 BARCODE SCAN 
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/barcode.jpeg)
 
 BARCODE SCAN RESULT
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/barcoderesult.jpeg)
 
 BARCODE SCAN OF A DATA MATRIX
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/datamatrix1.jpeg)
 
 RESULT OF THE DATA MATRIX BARCODE SCAN
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/datamatrix2.jpeg)
 
 TESTING ON YSLOW
 YSLOW TESTING
