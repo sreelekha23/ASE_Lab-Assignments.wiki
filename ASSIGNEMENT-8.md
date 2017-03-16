@@ -10,6 +10,7 @@ WEB LOGIN AFTER GIVING DETAILS
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/weblogin2.PNG)
 
 WEB REGISTER
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT8/DOCUMENTATION/web%20register.PNG)
 
 WEB REGISTER AFTER GIVING DETAILS
 
