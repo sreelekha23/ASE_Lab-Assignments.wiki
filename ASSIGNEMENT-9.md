@@ -1,11 +1,18 @@
 ASSIGNMENT 9
 
-Using Node.js Express Framework, complete the following tasks.
+SREELEKHA KOMMAREDDY CLASS ID: 45 EMAIL SKWYB.MAIL.UMKC.EDU
 
-Create a Private REST service that is Mashup of at least two public REST services.
 
-Use this private web service in your web/mobile/hybrid application
+FOLLOWING SCREENSHOT IS THE INDEX PAGE : 
 
-Try to use a different web service and create some good use case
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT9/documentation/login1%20(1).PNG)
 
-Application should have good UI/UX.
+WHEN TRYING TO LOGIN : 
+
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT9/documentation/sreeauth.PNG)
+
+FOLLOWING ARE THE SCREENSHOTS OF RESULTS : 
+
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT9/documentation/place.PNG)
+
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT9/documentation/dollar.PNG)
