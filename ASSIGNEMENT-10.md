@@ -19,15 +19,16 @@ The second is Graph Generation Page. The second page implements Update and Delet
 Register page
 ![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/register.PNG)
 Page after entering the details
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/update.PNG)
 Mongodb 
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/mongo.PNG)
 Details after updating
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/update1.PNG)
 mongodb details
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/mongoupdate.PNG)
 Before delete
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/beforedelete.PNG)
 Details after deleting
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/afterdelete.PNG)
 Mongo Db details
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/mongodelete.PNG)
