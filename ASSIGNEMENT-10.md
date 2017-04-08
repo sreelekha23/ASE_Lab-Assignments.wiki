@@ -17,7 +17,7 @@ The Register Page. In this page, the operations of Create and Read of CRUD are i
 The second is Graph Generation Page. The second page implements Update and Delete of CRUD
 
 Register page
-
+![](https://github.com/sreelekha23/ASE_Lab-Assignments/blob/master/ASSIGNMENT10/DOCUMENTATION/register.PNG)
 Page after entering the details
 
 Mongodb 
