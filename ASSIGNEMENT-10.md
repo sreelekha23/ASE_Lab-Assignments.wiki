@@ -15,3 +15,19 @@ The two Pages are:
 
 The Register Page. In this page, the operations of Create and Read of CRUD are implemented in the form of register.
 The second is Graph Generation Page. The second page implements Update and Delete of CRUD
+
+Register page
+
+Page after entering the details
+
+Mongodb 
+
+Details after updating
+
+mongodb details
+
+Before delete
+
+Details after deleting
+
+Mongo Db details
